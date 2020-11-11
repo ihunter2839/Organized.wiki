@@ -10,7 +10,7 @@ Instead, most states have enacted their own Freedom of Information laws which de
 
 ## How to Request Records
 
-If you are interested in requesting records from police departments, you can get started immediately using our request templates for your state. Enter the necessary personal information into the template, like your name and email address, and send the request to the department's Chief of Records or general email address. If you would like your request to be added to the department's public request log, please either cc <info@organizeapp.org> to your request email. Alternatively, you can add the request information directly to the relevant department's `requests.md` file and submit the changes in a new pull request.
+If you are interested in requesting records from police departments, you can get started immediately using our request templates for your state. Enter the necessary personal information into the template, like your name and email address, and send the request to the department's Chief of Records or general email address. If you would like your request to be added to the department's public request log, please either cc <info@organizeapp.org> to your request email. Alternatively, you can add the request information directly to the relevant department's `README.md` file and submit the changes in a new pull request.
 
 ## Other Ways to Contribute
 
