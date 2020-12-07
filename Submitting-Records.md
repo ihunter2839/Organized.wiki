@@ -22,7 +22,7 @@ If possible, please also include some additional details to help us categorize y
 + Your contact information
 
 ### Submit Records By Email
-Send your documents, description, and any other information to our core team at <info@organizeapp.org>. @ihunter2839 and @anujk15 will manage these emails for the near future and integrate your files and information into this repository. Your records will be housed in a unique directory associated with the department from which the information was requested.
+Send your documents, description, and any other information to our core team at <ihunter2839@gmail.com>. @ihunter2839 and @anujk15 will manage these emails for the near future and integrate your files and information into this repository. Your records will be housed in a unique directory associated with the department from which the information was requested.
 
 ### Submit Records By Pull Request
 Create a new PR to this repository with your documents, text, and any other information you'd like to submit in a new directory within the associated department's directory as its parent. @ihunter2839 and @anujk15 will accept the pull request so that the community can access the information immediately! 
